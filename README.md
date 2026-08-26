@@ -39,6 +39,19 @@ docker compose up -d
 PORT=9000 docker compose up -d
 ```
 
+**启用 API 密钥认证：**
+
+在 `.env` 中设置 `API_KEY`：
+
+```bash
+echo "API_KEY=your-secret-key" >> .env
+docker compose up -d
+```
+
+调用时需要在请求头中添加 `Authorization: Bearer <API_KEY>`。
+
+不设置 `API_KEY` 则不需要认证。
+
 ## API文档
 
 启动后访问：http://localhost:8000/docs
