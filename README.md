@@ -24,6 +24,21 @@ docker run -p 8000:8000 ocr-api
 docker compose up -d
 ```
 
+**修改端口（Docker）：**
+
+创建 `.env` 文件：
+
+```bash
+echo "PORT=9000" > .env
+docker compose up -d
+```
+
+或直接命令行指定：
+
+```bash
+PORT=9000 docker compose up -d
+```
+
 ## API文档
 
 启动后访问：http://localhost:8000/docs
