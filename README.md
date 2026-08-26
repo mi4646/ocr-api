@@ -1,6 +1,6 @@
 # OCR API
 
-简单的图片文字识别API，基于PaddleOCR。
+简单的图片文字识别API，基于RapidOCR。
 
 ## 快速开始
 
