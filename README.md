@@ -48,3 +48,7 @@ curl -X POST http://localhost:8000/v1/ocr \
 - BMP
 
 文件大小限制：20MB
+
+## 致谢
+
+本项目基于 [RapidAI/RapidOCR](https://github.com/RapidAI/RapidOCR) 构建。
