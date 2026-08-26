@@ -18,6 +18,12 @@ docker build -t ocr-api .
 docker run -p 8000:8000 ocr-api
 ```
 
+**Docker Compose：**
+
+```bash
+docker compose up -d
+```
+
 ## API文档
 
 启动后访问：http://localhost:8000/docs
